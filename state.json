@@ -1,0 +1,14 @@
+{
+  "known_ticket_sales": {
+    "83273": {
+      "recorded_at": "2026-12-15T17:12:26.889859+00:00",
+      "sale_start": "2026-09-28T10:30:00+02:00",
+      "source_url": "https://www.werder.de/tickets/maenner/auswaertsspiele"
+    },
+    "83340": {
+      "recorded_at": "2026-12-15T17:12:26.321822+00:00",
+      "sale_start": "2026-12-14T10:30:00+01:00",
+      "source_url": "https://www.werder.de/news/tickets/2026-2027/tickets-augsburg-141226"
+    }
+  }
+}
